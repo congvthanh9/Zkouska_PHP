@@ -1,0 +1,15 @@
+CREATE DATABASE oa_zkouska CHARACTER SET utf8 COLLATE utf8_czech_ci;
+USE oa_zkouska;
+
+CREATE TABLE uzivatele (
+    Id INT AUTO_INCREMENT PRIMARY KEY,
+    Jmeno VARCHAR(80),
+    Prijmeni VARCHAR(80),
+    Email VARCHAR(80)
+);
+
+INSERT INTO uzivatele (Jmeno, Prijmeni, Email) VALUES
+('Jan', 'Novák', 'novak@mail.cz'),
+('Jana', 'Nováková', 'novakova@mail.cz'),
+('Kateřina', 'Nováková', 'katerina.novakova@mail.cz'),
+('Vase', 'Jmeno', 'nahodny@mail.cz');
